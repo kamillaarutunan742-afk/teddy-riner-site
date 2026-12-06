@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тедди Ринер — Легенда дзюдо</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">ТЕДДИ РИНЕР</a>
+            <nav class="header__nav" id="nav-menu">
+                <a href="#hero" class="nav__link">Главная</a>
+                <a href="#about" class="nav__link">О персонаже</a>
+                <a href="#achievements" class="nav__link">Достижения</a>
+                <a href="#gallery" class="nav__link">Галерея</a>
+                <a href="#philosophy" class="nav__link">Философия</a>
+                <a href="#contact" class="nav__link">Контакты</a>
+            </nav>
+            <button class="header__burger" id="burger-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">ТЕДДИ РИНЕР</h1>
+            <p class="hero__subtitle">5-кратный олимпийский чемпион</p>
+            <p class="hero__quote">«Я не просто борюсь. Я творю историю.»</p>
+            <a href="#about" class="btn btn--gold">Узнать больше</a>
+        </div>
+        <div class="hero__image">
+            <img src="assets/images/photo1.png" alt="Тедди Ринер">
+        </div>
+    </section>
+
+    <!-- О ПЕРСОНАЖЕ -->
+    <section class="about" id="about">
+        <h2 class="section-title">О персонаже</h2>
+        <p class="about__text">
+            Тедди Ринер — французский дзюдоист, один из самых титулованных спортсменов в истории этого вида спорта. 
+            Родился в 1989 году в Гваделупе и вырос в Париже. На татами выступает в тяжелом весе. 
+            На Играх в Париже в 2024 году Ринер завоевал золото в личном и командном зачетах.
+        </p>
+    </section>
+
+    <!-- ДОСТИЖЕНИЯ -->
+    <section class="achievements" id="achievements">
+        <h2 class="section-title">Достижения</h2>
+        <div class="achievements__grid">
+            <div class="achievement-card">
+                <span class="achievement-card__number">5</span>
+                <span class="achievement-card__text">Олимпийских золотых медалей</span>
+            </div>
+            <div class="achievement-card">
+                <span class="achievement-card__number">11</span>
+                <span class="achievement-card__text">Титулов чемпиона мира</span>
+            </div>
+            <div class="achievement-card">
+                <span class="achievement-card__number">154</span>
+                <span class="achievement-card__text">Победы подряд</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Галерея</h2>
+        <div class="gallery__grid">
+            <img src="assets/images/photo2.png" alt="Фото 2" class="gallery__img">
+            <img src="assets/images/photo3.png" alt="Фото 3" class="gallery__img">
+            <img src="assets/images/photo4.png" alt="Фото 4" class="gallery__img">
+            <img src="assets/images/photo5.png" alt="Фото 5" class="gallery__img">
+            <img src="assets/images/photo6.png" alt="Фото 6" class="gallery__img">
+            <img src="assets/images/photo7.png" alt="Фото 7" class="gallery__img">
+        </div>
+    </section>
+
+    <!-- ФИЛОСОФИЯ -->
+    <section class="philosophy" id="philosophy">
+        <h2 class="section-title section-title--white">Философия</h2>
+        <div class="philosophy__quotes">
+            <p>«Дзюдо — это путь к совершенствованию духа и тела.»</p>
+            <p>«Уважение к сопернику — главное на татами.»</p>
+            <p>«Каждая тренировка — шаг к победе.»</p>
+        </div>
+    </section>
+
+    <!-- ФОРМА (Со вставленной ссылкой Formspree) -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Оставить отзыв</h2>
+        <form class="form" id="contact-form" action="https://formspree.io/f/xrpkgrzl" method="POST">
+            <input type="text" id="name" name="name" placeholder="Ваше имя" class="form__input" required>
+            <input type="email" id="email" name="email" placeholder="Ваш Email" class="form__input" required>
+            <textarea id="message" name="message" placeholder="Сообщение" class="form__textarea" rows="4" required></textarea>
+            <button type="submit" class="btn btn--gold">Отправить</button>
+            <p id="form-message" class="form__message"></p>
+        </form>
+    </section>
+
+    <!-- ФУТЕР С СОЦСЕТЯМИ -->
+    <footer class="footer">
+        <div class="footer__socials">
+            <a href="https://www.instagram.com/teddyriner/" target="_blank" title="Instagram">📷 Instagram</a>
+            <a href="https://twitter.com/TeddyRiner" target="_blank" title="X (Twitter)">🐦 X (Twitter)</a>
+            <a href="https://www.facebook.com/TeddyRinerOfficiel/" target="_blank" title="Facebook">📘 Facebook</a>
+            <a href="https://www.youtube.com/results?search_query=teddy+riner" target="_blank" title="YouTube">▶️ YouTube</a>
+        </div>
+        <p>© 2026 Фан-проект. Не связан с Тедди Ринером.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
